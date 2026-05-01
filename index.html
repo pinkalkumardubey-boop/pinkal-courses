@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pinkal Kumar Dubey | Education Courses</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Pinkal Kumar Dubey home">
+        <span class="brand-mark">PKD</span>
+        <span>Pinkal Kumar Dubey</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#courses">Courses</a>
+        <a href="#learn">Learning</a>
+        <a href="#upload">Upload</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="nav-cta" data-scroll="#courses">Browse Courses</button>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow">Education creator and course mentor</p>
+          <h1>Learn practical skills with Pinkal Kumar Dubey</h1>
+          <p class="hero-text">
+            A personal learning platform for video lectures, structured courses,
+            paid enrollments, and student progress.
+          </p>
+          <div class="hero-actions">
+            <button class="primary-action" data-scroll="#courses">Start Learning</button>
+            <button class="secondary-action" data-scroll="#upload">Creator Panel</button>
+          </div>
+          <div class="trust-row" aria-label="Platform highlights">
+            <span>HD lectures</span>
+            <span>Secure checkout ready</span>
+            <span>Student dashboard</span>
+          </div>
+        </div>
+        <div class="hero-visual" aria-label="Online education studio illustration">
+          <img src="assets/hero-education.svg" alt="Online teaching studio with video lectures" />
+        </div>
+      </section>
+
+      <section class="stats-band" aria-label="Brand highlights">
+        <div>
+          <strong>34</strong>
+          <span>Years of life experience</span>
+        </div>
+        <div>
+          <strong>6</strong>
+          <span>Starter course formats</span>
+        </div>
+        <div>
+          <strong>24/7</strong>
+          <span>Access after purchase</span>
+        </div>
+      </section>
+
+      <section class="section" id="courses">
+        <div class="section-heading">
+          <p class="eyebrow">Course store</p>
+          <h2>Video courses students can purchase</h2>
+        </div>
+        <div class="course-toolbar">
+          <button class="filter active" data-filter="all">All</button>
+          <button class="filter" data-filter="foundation">Foundation</button>
+          <button class="filter" data-filter="exam">Exam Prep</button>
+          <button class="filter" data-filter="skills">Skills</button>
+        </div>
+        <div class="course-grid" id="courseGrid"></div>
+      </section>
+
+      <section class="learning-panel" id="learn">
+        <div class="learning-copy">
+          <p class="eyebrow">Student area</p>
+          <h2>Your enrolled lectures</h2>
+          <p>
+            After payment, students can open their purchased course, watch
+            lectures, and continue from the learning dashboard.
+          </p>
+        </div>
+        <div class="player-shell">
+          <div class="video-frame">
+            <button class="play-button" aria-label="Play selected lecture">Play</button>
+          </div>
+          <div class="lesson-list" id="lessonList"></div>
+        </div>
+      </section>
+
+      <section class="section upload-section" id="upload">
+        <div class="section-heading">
+          <p class="eyebrow">Creator panel</p>
+          <h2>Upload a new lecture package</h2>
+        </div>
+        <form class="upload-form" id="uploadForm">
+          <label>
+            Course title
+            <input name="title" type="text" placeholder="Example: Complete Math Foundation" required />
+          </label>
+          <label>
+            Category
+            <select name="category">
+              <option value="foundation">Foundation</option>
+              <option value="exam">Exam Prep</option>
+              <option value="skills">Skills</option>
+            </select>
+          </label>
+          <label>
+            Price in INR
+            <input name="price" type="number" min="99" step="50" placeholder="999" required />
+          </label>
+          <label>
+            Video lecture link
+            <input name="video" type="url" placeholder="https://youtube.com/..." />
+          </label>
+          <label>
+            Video file
+            <input name="videoFile" type="file" accept="video/*" />
+          </label>
+          <label class="wide">
+            Short description
+            <textarea name="description" rows="4" placeholder="What students will learn..." required></textarea>
+          </label>
+          <button class="primary-action wide" type="submit">Add Course</button>
+        </form>
+      </section>
+
+      <section class="contact-band" id="contact">
+        <div>
+          <p class="eyebrow">Build the brand</p>
+          <h2>Ready for payments, video hosting, and student logins</h2>
+        </div>
+        <a class="contact-button" href="mailto:pinkal@example.com">Contact Pinkal</a>
+      </section>
+    </main>
+
+    <dialog class="checkout-modal" id="checkoutModal">
+      <form method="dialog">
+        <button class="close-button" aria-label="Close checkout">x</button>
+      </form>
+      <div id="checkoutContent"></div>
+    </dialog>
+
+    <footer class="site-footer">
+      <span>(c) 2026 Pinkal Kumar Dubey</span>
+      <span>Personal education brand and course platform</span>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
